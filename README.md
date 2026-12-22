@@ -1,164 +1,79 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=&fontSize=0&animation=twinkling"/>
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=35&duration=2800&pause=2000&color=A9FEF7&center=true&vCenter=true&width=940&lines=👋+Hi,+I'm+Rittik+Sadhukhan!;Co-Founder+of+ClicknGO;Full+Stack+Developer;Digital+Marketing+Expert;Building+the+Future+with+Code!" alt="Typing SVG" />
-</div>
-
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</div>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Technologist.png" alt="👨‍💻" width="35" /> About Me
-
-<img align="right" alt="Coding" width="350" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
-```typescript
-const rittik = {
-    pronouns: "He" | "Him",
-    location: "West Bengal, India 🇮🇳",
-    company: "ClicknGo (Co-Founder)",
-    role: "Full Stack Developer & Digital Marketing Expert",
-    experience: "6+ years",
-    passion: ["Innovation", "Problem Solving", "Scalable Solutions"],
-    currentFocus: "Building next-gen web applications",
-    funFact: "I debug with console.log and I'm proud of it! 😄"
-};
-```
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</div>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="🛠️" width="35" /> Tech Arsenal
-
-<div align="center">
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" alt="🖥️" width="25" /> Frontend Technologies
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind,bootstrap,sass" />
+<a href="https://rittiksadhukhan.com">
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+  <img src="./assets/hero.svg" width="100%" alt="Rittik Sadhukhan. Full Stack Developer at ClicknGo, West Bengal, India.">
+</picture>
+</a>
 </p>
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" alt="⚙️" width="25" /> Backend Technologies
+I'm a full stack developer at **ClicknGo Tech Service Pvt. Ltd.** I build web products end to end, then help people find them. Right now I'm building next-gen web applications. I debug with `console.log` and I'm proud of it.
+
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,php,laravel,express" />
+<a href="https://rittiksadhukhan.com"><img src="./assets/btn-portfolio.svg" height="44" alt="See my portfolio"></a>
+<a href="https://www.linkedin.com/in/astarand/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:Rittik.SK@hotmail.com"><img src="./assets/btn-email.svg" height="44" alt="Email me"></a>
 </p>
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/File%20Cabinet.png" alt="🗄️" width="25" /> Databases & Cloud
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,docker,kubernetes" />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/numbers-mobile.svg">
+  <img src="./assets/numbers.svg" width="100%" alt="96+ projects delivered. 6+ years of experience.">
+</picture>
 </p>
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Pick.png" alt="⚒️" width="25" /> Development Tools
-  <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,npm" />
-  <img src="https://img.icons8.com/color/48/000000/adobe-photoshop.png" title="Adobe Photoshop" alt="Photoshop" />
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/work-mobile.svg">
+  <img src="./assets/work.svg" width="100%" alt="Selected work. Live and in use.">
+</picture>
 </p>
 
+<p>
+<a href="https://methotx.com/"><img src="./assets/project-methotx.webp" width="418" alt="MethotX: compliance and accounting SaaS. PHP, jQuery, Bootstrap."></a>
+<a href="https://nalandalearning.org/"><img src="./assets/project-nalanda.webp" width="418" alt="Nalanda Learning: education platform. Next.js, React, Bootstrap."></a>
+<a href="https://djcnaturestay.com/"><img src="./assets/project-djc.webp" width="418" alt="DJC Nature Stay: jungle resort with online booking. PHP, Razorpay."></a>
+<a href="https://www.wildernestgoa.com/"><img src="./assets/project-wildernest.webp" width="418" alt="Wildernest Goa: eco-resort with direct booking. PHP, Tailwind CSS, jQuery."></a>
+<a href="https://360bizservice.com/"><img src="./assets/project-360biz.webp" width="418" alt="360 Business Services: registration and compliance. Laravel, Bootstrap."></a>
+<a href="https://360propertieshub.com/"><img src="./assets/project-360prop.webp" width="418" alt="360 Properties Hub: property approvals consultancy. Laravel, Bootstrap."></a>
+</p>
 
-</div>
+<p>
+<a href="https://rittiksadhukhan.com/work"><img src="./assets/btn-allwork.svg" height="44" alt="See all my work"></a>
+</p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</div>
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/capabilities-mobile.svg">
+  <img src="./assets/capabilities.svg" width="100%" alt="What I do. Build: React and Next.js front ends on Node.js or Laravel, connected through REST and GraphQL APIs. Scale: system architecture, MySQL and MongoDB query optimization, Docker, CI/CD and AWS. Grow: SEO, SEM and product strategy. Lead: project planning, team management, mentoring and client relations.">
+</picture>
+</p>
 
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack. Frontend: React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Sass, Bootstrap. Backend: Node.js, Express, PHP, Laravel, GraphQL. Data and cloud: MySQL, MongoDB, AWS, Docker, Kubernetes. Tools: Git, GitHub, VS Code, Figma, Photoshop, Postman, npm.">
+</picture>
+</p>
 
-## 🏆 Achievements & Skills
-
-<div align="center">
-
-### 🔥 Core Competencies Core Competencies
-
-```yaml
-Technical Skills:
-  Frontend: [ "React Ecosystem", "Modern CSS", "JavaScript ES6+", "TypeScript" ]
-  Backend: [ "Node.js", "PHP/Laravel", "RESTful APIs", "GraphQL" ]
-  Database: [ "MySQL Optimization", "MongoDB", "Database Design", "Query Optimization" ]
-  DevOps: [ "AWS Services", "Docker", "CI/CD", "Server Management" ]
-  
-Soft Skills:
-  Leadership: [ "Team Management", "Project Planning", "Mentoring" ]
-  Business: [ "Digital Marketing", "SEO", "Product Strategy", "Client Relations" ]
-  Innovation: [ "Problem Solving", "System Architecture", "Performance Optimization" ]
-```
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="📈" width="25" /> Professional Highlights
-
-- ⭐ **Co-Founded ClicknGo Tech Service Pvt.Ltd** - Leading innovative web solutions
-- ⭐ **6+ Years Experience** - Full-stack development expertise
-- ⭐ **96+ Projects Delivered** - From startups to enterprise solutions
-- ⭐ **Digital Marketing Expert** - SEO, SEM, and growth strategies
-
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</div>
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/astarand/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn" />
-</a>
-<a href="https://x.com/RittikSadhukhan">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1DA1F2" alt="Twitter" />
-</a>
-<a href="https://imrittik.in">
-  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=FF5722" alt="Portfolio" />
-</a>
+<p>
 <a href="mailto:Rittik.SK@hotmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=D14836" alt="Email" />
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/contact-mobile.svg">
+  <img src="./assets/contact.svg" width="100%" alt="Let's build something amazing.">
+</picture>
 </a>
+</p>
 
-<br><br>
+<p>
+<a href="https://x.com/RittikSadhukhan"><img src="./assets/btn-x.svg" height="44" alt="X"></a>
+<a href="https://instagram.com/astarand_official"><img src="./assets/btn-instagram.svg" height="44" alt="Instagram"></a>
+<a href="https://facebook.com/rittik.sadhukhan/"><img src="./assets/btn-facebook.svg" height="44" alt="Facebook"></a>
+<a href="https://discord.gg/8DFwaBvs"><img src="./assets/btn-discord.svg" height="44" alt="Discord"></a>
+</p>
 
-<a href="https://instagram.com/astarand_official">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F" alt="Instagram" />
-</a>
-<a href="https://facebook.com/rittik.sadhukhan/">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=1877F2" alt="Facebook" />
-</a>
+> "First, solve the problem. Then, write the code." — John Johnson
 
-<a href="https://discord.gg/8DFwaBvs">
-  <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white&labelColor=7289DA" alt="Discord" />
-</a>
-
-<br><br>
-
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-</div>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" alt="📈" width="35" /> Profile Analytics
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Astarand&color=A9FEF7&style=for-the-badge&label=Profile+Views)
-![GitHub Followers](https://img.shields.io/github/followers/Astarand?color=A9FEF7&style=for-the-badge&label=Followers&logo=github)
-![GitHub Stars](https://img.shields.io/github/stars/Astarand?color=A9FEF7&style=for-the-badge&label=Stars&logo=github)
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=65"/>
-</div>
-
----
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=18&duration=2000&pause=1000&color=A9FEF7&center=true&vCenter=true&width=600&lines=💡+Innovation+through+Code;🚀+Building+Tomorrow's+Solutions;⚡+Powered+by+Passion+%26+Coffee" alt="Footer Typing" />
-</div>
-
-<div align="center">
-  
-**"First, solve the problem. Then, write the code."** - *John Johnson*
-
-*Let's build something amazing together!* <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="🤝" width="25" />
-
-</div>
+![Profile views](https://komarev.com/ghpvc/?username=Astarand&color=4F8CFF&style=flat-square&label=Profile+views)
+![GitHub followers](https://img.shields.io/github/followers/Astarand?style=flat-square&label=Followers&labelColor=555&color=4F8CFF)
+![GitHub stars](https://img.shields.io/github/stars/Astarand?style=flat-square&label=Stars&labelColor=555&color=4F8CFF)
